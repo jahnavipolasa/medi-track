@@ -1,0 +1,15 @@
+package entity;
+
+public enum Specialization {
+    CARDIOLOGY,
+    DERMATOLOGY,
+    NEUROLOGY,
+    ORTHOPEDICS,
+    PEDIATRICS,
+    GYNECOLOGY,
+    ONCOLOGY,
+    RADIOLOGY,
+    PSYCHIATRY,
+    GENERAL_MEDICINE,
+    ENDOCRINOLOGY
+}
